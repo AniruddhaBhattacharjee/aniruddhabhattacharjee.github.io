@@ -32,7 +32,7 @@ As a graduate student, I was part of the **DSP Technology Development Lab**, at 
   - Trained the neural net for 1600 epochs. Deep learning model built and trained with Tensorflow-Python.
   - Achieved lift coefficient estimation accuracy of 98.63% and the neural network is also able to estimate lift coefficients of arbitrary airfoil shapes (completely new shapes).
 
-  **Project Repository**: [airfoil-nn-GitHub](https://github.com/ARZ3N/Airfoil_NN)
+  **Project Repository**: [airfoil-nn-GitHub](https://github.com/AniruddhaBhattacharjee/Airfoil_NN)
 
 - ### **_Human Arm Motion Capture Using IMU Sensors_**
   ![poster](/assets/media/IMU_ARM/IMU_Project_poster.PNG)
