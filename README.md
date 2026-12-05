@@ -1,5 +1,5 @@
 Welcome to my Github page! I recently graduated with a Master's degree in Electrical Engineering from Arizona State University, in May 2024. I am interested in Computer Engineering, Controls and Digital Signal Processing. I like to work at the intersection of hardware and software systems, and develop computing systems for DSP, Control, sensing and robotic systems.
-### [<< GitHub >>](https://github.com/ARZ3N)
+### [<< GitHub >>](https://github.com/AniruddhaBhattacharjee)
 
 ## Contents
 - [Research Activities](#research-activities)
